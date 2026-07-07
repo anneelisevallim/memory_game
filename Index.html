@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="./css/board.css">
+    <link rel="stylesheet" href="./css/main.css">
+
+</head>
+<body>
+    <template id="cardTemplate">
+        <div id="board" class="hidden"></div>
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front"></div>
+                <div class="flip-card-back"><img src="./images/heroes/card01.jpg" alt=""></div>
+            </div>
+        </div>
+    </template>
+
+    <div id="menu">
+        <h1>Memory Game</h1>
+        <div class="container"><select name="" id="numCards"></select><button id="start">start</button></div>
+    </div>
+    <script src="./JS/main.js"></script>
+</body>
+</html>
